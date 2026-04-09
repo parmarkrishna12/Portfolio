@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Krishna Parmar — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">
+      <span class="logo-box">K</span><span class="logo-name">rishna</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU OVERLAY (separate from nav, controlled by JS) -->
+  <div id="mobile-menu" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:#f5f0e8;z-index:9999;flex-direction:column;align-items:center;justify-content:center;gap:2rem;">
+    <button id="mobile-close" style="position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;font-size:2rem;cursor:pointer;color:#1a1208;line-height:1;">&#x2715;</button>
+    <a href="#about" class="mob-link">About</a>
+    <a href="#experience" class="mob-link">Experience</a>
+    <a href="#education" class="mob-link">Education</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#contact" class="mob-link mob-cta">Let's Talk</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-left">
+        <div class="hero-pill">
+          <span class="pill-dot"></span>
+          Open to opportunities · Mumbai, India
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line">Krishna</span>
+          <span class="title-line title-outline">Parmar</span>
+        </h1>
+        <div class="hero-role-wrap">
+          <span class="role-static">I craft </span>
+          <span class="role-typed" id="typed"></span><span class="role-cursor">_</span>
+        </div>
+        <p class="hero-bio">
+          B.Sc. IT student, web developer &amp; data analyst building clean digital experiences. IIC Hackathon winner with published AI research.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="cta-primary"><span>View Projects</span><i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="cta-secondary">Hire Me</a>
+        </div>
+        <div class="hero-social-row">
+          <a href="https://github.com/parmarkrishna12" target="_blank" class="social-chip"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/krishna-parmar-900226304" target="_blank" class="social-chip"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+          <a href="mailto:kkparmar564@gmail.com" class="social-chip"><i class="fas fa-envelope"></i> Email</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-wrap">
+          <div class="photo-deco"></div>
+          <div class="photo-frame">
+            <div class="photo-frame-inner">
+              <img src="krishna.jpeg" alt="Krishna Parmar" class="hero-photo"/>
+            </div>
+          </div>
+          <div class="photo-badge badge-top"><i class="fas fa-code"></i><span>Web Dev</span></div>
+          <div class="photo-badge badge-bottom"><i class="fas fa-chart-bar"></i><span>Data Analyst</span></div>
+        </div>
+        <div class="hero-stats-grid">
+          <div class="hstat"><span class="hstat-n">4+</span><span class="hstat-l">Projects</span></div>
+          <div class="hstat"><span class="hstat-n">1</span><span class="hstat-l">Internship</span></div>
+          <div class="hstat"><span class="hstat-n">3+</span><span class="hstat-l">Awards</span></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll-btn">
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      <span>Scroll to explore</span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="sec-eyebrow">About Me</div>
+      <h2 class="sec-title">Turning ideas into <em>real products</em></h2>
+      <div class="about-grid">
+        <div class="about-bio-col">
+          <p>I'm a final-year B.Sc. IT student at Usha Pravin Gandhi College, Mumbai, with a strong foundation in front-end development and data analytics. I love building things that look great and work even better.</p>
+          <p>Outside of coursework, I've interned as a web developer, won a national hackathon, and co-authored a research paper on LLM performance in medical AI — presented at an international conference.</p>
+          <p>I'm currently looking for internships and full-time roles where I can contribute, grow, and ship great work.</p>
+          <div class="about-actions">
+            <a href="https://github.com/parmarkrishna12" target="_blank" class="about-btn"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/krishna-parmar-900226304" target="_blank" class="about-btn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+          </div>
+        </div>
+        <div class="about-cards-col">
+          <div class="about-feat-card">
+            <div class="afc-icon" style="background:linear-gradient(135deg,#b5651d,#d4a853)"><i class="fas fa-laptop-code"></i></div>
+            <div><h4>Front-End Developer</h4><p>Responsive, accessible UIs with HTML, CSS, Bootstrap &amp; JavaScript</p></div>
+          </div>
+          <div class="about-feat-card">
+            <div class="afc-icon" style="background:linear-gradient(135deg,#a0522d,#c8956c)"><i class="fas fa-chart-pie"></i></div>
+            <div><h4>Data Analyst</h4><p>Insights from raw data using Excel, Power BI &amp; MySQL</p></div>
+          </div>
+          <div class="about-feat-card">
+            <div class="afc-icon" style="background:linear-gradient(135deg,#c8956c,#d4a853)"><i class="fas fa-trophy"></i></div>
+            <div><h4>IIC Hackathon Winner</h4><p>1st place at Institution's Innovation Council Hackathon</p></div>
+          </div>
+          <div class="about-feat-card">
+            <div class="afc-icon" style="background:linear-gradient(135deg,#5a8a5a,#a0522d)"><i class="fas fa-robot"></i></div>
+            <div><h4>AI Researcher</h4><p>Published international paper on LLMs in medical AI</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="sec-eyebrow">Work History</div>
+      <h2 class="sec-title">Professional <em>Experience</em></h2>
+      <div class="exp-wrapper">
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-logo-box">IC</div>
+            <div class="exp-title-block">
+              <h3>Web Developer Intern</h3>
+              <span class="exp-company">IITIANCRAFT</span>
+            </div>
+            <div class="exp-date-badge"><i class="fas fa-calendar-alt"></i> Aug – Nov 2025</div>
+          </div>
+          <div class="exp-divider"></div>
+          <div class="exp-body">
+            <div class="exp-points-grid">
+              <div class="exp-pt"><span class="pt-icon"><i class="fas fa-check"></i></span>Designed and developed responsive front-end components</div>
+              <div class="exp-pt"><span class="pt-icon"><i class="fas fa-check"></i></span>Assisted in UI/UX implementation, testing &amp; performance optimization</div>
+              <div class="exp-pt"><span class="pt-icon"><i class="fas fa-check"></i></span>Ensured mobile responsiveness across all pages</div>
+              <div class="exp-pt"><span class="pt-icon"><i class="fas fa-check"></i></span>Collaborated with designers, backend devs &amp; testers</div>
+              <div class="exp-pt"><span class="pt-icon"><i class="fas fa-check"></i></span>Participated in weekly progress reviews &amp; planning meetings</div>
+            </div>
+            <div class="exp-stack">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="sec-eyebrow">Academics</div>
+      <h2 class="sec-title">My <em>Education</em></h2>
+      <div class="edu-layout">
+        <div class="edu-timeline-col">
+          <div class="edu-item">
+            <div class="edu-dot"><i class="fas fa-graduation-cap"></i></div>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <div>
+                  <span class="edu-tag">2023 – 2026 · Current</span>
+                  <h3>B.Sc. Information Technology</h3>
+                  <p class="edu-inst"><i class="fas fa-university"></i> Usha Pravin Gandhi College, Mumbai</p>
+                </div>
+              </div>
+              <p class="edu-desc">Comprehensive IT degree covering software development, data analysis, web technologies, and AI applications.</p>
+              <div class="edu-chips"><span>Web Dev</span><span>Data Structures</span><span>DBMS</span><span>Python</span><span>Software Engg.</span></div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-dot"><i class="fas fa-school"></i></div>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <div>
+                  <span class="edu-tag">Higher Secondary · HSC</span>
+                  <h3>Science Stream</h3>
+                  <p class="edu-inst"><i class="fas fa-school"></i> KES Shroff College</p>
+                </div>
+                <div class="edu-score-badge"><span class="score-num">86.16</span><span class="score-pct">%</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-dot"><i class="fas fa-book"></i></div>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <div>
+                  <span class="edu-tag">Secondary School · SSC</span>
+                  <h3>Grade 10</h3>
+                  <p class="edu-inst"><i class="fas fa-school"></i> Lexicon Global School</p>
+                </div>
+                <div class="edu-score-badge"><span class="score-num">80.00</span><span class="score-pct">%</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ach-col">
+          <h3 class="ach-heading">Achievements</h3>
+          <div class="ach-card ach-gold">
+            <div class="ach-icon-wrap"><i class="fas fa-trophy"></i></div>
+            <div class="ach-content"><h4>IIC Hackathon — 1st Place</h4><p>Won the Institution's Innovation Council Hackathon competing against college-wide teams</p></div>
+          </div>
+          <div class="ach-card ach-blue">
+            <div class="ach-icon-wrap"><i class="fas fa-file-alt"></i></div>
+            <div class="ach-content"><h4>International Conference Paper</h4><p>Presented research on LLM performance &amp; accuracy in medical AI applications</p></div>
+          </div>
+          <div class="ach-card ach-purple">
+            <div class="ach-icon-wrap"><i class="fas fa-users"></i></div>
+            <div class="ach-content"><h4>Techvenza Member</h4><p>Active member of a technical community focused on skill development &amp; innovation</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="sec-eyebrow">What I've Built</div>
+      <h2 class="sec-title">Featured <em>Projects</em></h2>
+      <p class="sec-sub">All projects are deployed on Vercel — click Live to explore them.</p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 — Resume Builder -->
+        <div class="proj-card">
+          <div class="proj-preview">
+            <div class="proj-browser-bar">
+              <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+              <div class="browser-url"><span>resume-builder-nu-snowy.vercel.app</span></div>
+            </div>
+            <div class="proj-iframe-wrap">
+              <iframe src="https://resume-builder-nu-snowy.vercel.app/" loading="lazy" sandbox="allow-scripts allow-same-origin" title="Resume Builder preview"></iframe>
+            </div>
+            <div class="proj-preview-overlay"></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-icon-wrap" style="background:linear-gradient(135deg,#a0522d,#c8956c)"><i class="fas fa-file-invoice"></i></div>
+              <div class="proj-links">
+                <a href="https://github.com/parmarkrishna12" target="_blank" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
+                <a href="https://resume-builder-nu-snowy.vercel.app/" target="_blank" class="proj-link-btn proj-live"><i class="fas fa-external-link-alt"></i> Live</a>
+              </div>
+            </div>
+            <h3>Resume Builder</h3>
+            <p>Web-based application that collects user info via a structured form, auto-generates a professional resume layout with live preview and one-click download.</p>
+            <div class="proj-tags"><span>Core Java</span><span>HTML</span><span>CSS</span><span>PDF Export</span></div>
+            <div class="proj-footer">
+              <span class="proj-category">Web Application</span>
+              <span class="proj-vercel"><i class="fas fa-triangle" style="font-size:.6rem"></i> Vercel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 — Simple Search Engine -->
+        <div class="proj-card">
+          <div class="proj-preview">
+            <div class="proj-browser-bar">
+              <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+              <div class="browser-url"><span>searchkaro.vercel.app</span></div>
+            </div>
+            <div class="proj-iframe-wrap">
+              <iframe src="https://searchkaro.vercel.app/" loading="lazy" sandbox="allow-scripts allow-same-origin" title="Simple Search Engine preview"></iframe>
+            </div>
+            <div class="proj-preview-overlay"></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-icon-wrap" style="background:linear-gradient(135deg,#5a8a5a,#a0522d)"><i class="fas fa-search"></i></div>
+              <div class="proj-links">
+                <a href="https://github.com/parmarkrishna12" target="_blank" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
+                <a href="https://searchkaro.vercel.app/" target="_blank" class="proj-link-btn proj-live"><i class="fas fa-external-link-alt"></i> Live</a>
+              </div>
+            </div>
+            <h3>Simple Search Engine</h3>
+            <p>Keyword-based search system with a predefined dataset. Instantly retrieves and displays all matching results in a clean, readable format as you type.</p>
+            <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>DOM</span></div>
+            <div class="proj-footer">
+              <span class="proj-category">Frontend Project</span>
+              <span class="proj-vercel"><i class="fas fa-triangle" style="font-size:.6rem"></i> Vercel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 — Arham Design Studio -->
+        <div class="proj-card">
+          <div class="proj-preview">
+            <div class="proj-browser-bar">
+              <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+              <div class="browser-url"><span>arhamdesignstudio.vercel.app</span></div>
+            </div>
+            <div class="proj-iframe-wrap">
+              <iframe src="https://arhamdesignstudio.vercel.app/" loading="lazy" sandbox="allow-scripts allow-same-origin" title="Arham Design Studio preview"></iframe>
+            </div>
+            <div class="proj-preview-overlay"></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-icon-wrap" style="background:linear-gradient(135deg,#c8956c,#d4a853)"><i class="fas fa-paint-brush"></i></div>
+              <div class="proj-links">
+                <a href="https://github.com/parmarkrishna12" target="_blank" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
+                <a href="https://arhamdesignstudio.vercel.app/" target="_blank" class="proj-link-btn proj-live"><i class="fas fa-external-link-alt"></i> Live</a>
+              </div>
+            </div>
+            <h3>Arham Design Studio</h3>
+            <p>Official website for Arham Design Studio — a clean, fully responsive front-end project showcasing the studio's identity, services, and client portfolio work.</p>
+            <div class="proj-tags"><span>HTML</span><span>CSS</span><span>Responsive</span><span>UI Design</span></div>
+            <div class="proj-footer">
+              <span class="proj-category">Website</span>
+              <span class="proj-vercel"><i class="fas fa-triangle" style="font-size:.6rem"></i> Vercel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 — Expert Medical System (Coming Soon) -->
+        <div class="proj-card proj-coming-soon">
+          <div class="proj-preview">
+            <div class="proj-browser-bar">
+              <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+              <div class="browser-url"><span>expert-medical-system.vercel.app</span></div>
+            </div>
+            <div class="proj-preview-placeholder">
+              <i class="fas fa-heartbeat"></i>
+              <span>Coming Soon</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-icon-wrap" style="background:linear-gradient(135deg,#b5651d,#d4a853)"><i class="fas fa-heartbeat"></i></div>
+              <div class="proj-links">
+                <a href="https://github.com/parmarkrishna12" target="_blank" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
+                <span class="proj-link-btn proj-coming-badge"><i class="fas fa-clock"></i> Coming Soon</span>
+              </div>
+            </div>
+            <span class="proj-featured-badge">⭐ Featured</span>
+            <h3>Expert Medical System</h3>
+            <p>AI-powered Python healthcare app with appointment booking, scheduling conflict prevention, intelligent chatbot for symptom guidance, and digitized patient records.</p>
+            <div class="proj-tags"><span>Python</span><span>AI / ML</span><span>MySQL</span><span>Chatbot</span><span>Healthcare</span></div>
+            <div class="proj-footer">
+              <span class="proj-category">AI Application</span>
+              <span class="proj-coming-label"><i class="fas fa-hourglass-half"></i> Not launched yet</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="sec-eyebrow">Toolkit</div>
+      <h2 class="sec-title">Technical <em>Skills</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-block">
+          <div class="skill-block-header">
+            <div class="sb-icon" style="background:linear-gradient(135deg,#c8956c,#d4a853)"><i class="fas fa-chart-pie"></i></div>
+            <h3>Data Analysis</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="fas fa-table"></i> Microsoft Excel</span>
+            <span class="skill-pill"><i class="fas fa-chart-bar"></i> Power BI</span>
+            <span class="skill-pill"><i class="fas fa-database"></i> MySQL</span>
+            <span class="skill-pill"><i class="fas fa-file-excel"></i> Data Visualization</span>
+            <span class="skill-pill"><i class="fas fa-filter"></i> Data Cleaning</span>
+          </div>
+        </div>
+
+        <div class="skill-block">
+          <div class="skill-block-header">
+            <div class="sb-icon" style="background:linear-gradient(135deg,#b5651d,#c8956c)"><i class="fas fa-globe"></i></div>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-pill"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="skill-pill"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-pill"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+            <span class="skill-pill"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="skill-block">
+          <div class="skill-block-header">
+            <div class="sb-icon" style="background:linear-gradient(135deg,#5a8a5a,#b5651d)"><i class="fas fa-code"></i></div>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-pill"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-pill"><i class="fas fa-hashtag"></i> C#</span>
+            <span class="skill-pill"><i class="fas fa-brain"></i> AI / ML</span>
+            <span class="skill-pill"><i class="fas fa-robot"></i> Chatbot Dev</span>
+          </div>
+        </div>
+
+        <div class="skill-block">
+          <div class="skill-block-header">
+            <div class="sb-icon" style="background:linear-gradient(135deg,#a0522d,#d4a853)"><i class="fas fa-tools"></i></div>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="fab fa-github"></i> GitHub</span>
+            <span class="skill-pill"><i class="fas fa-plug"></i> API Integration</span>
+            <span class="skill-pill"><i class="fas fa-code"></i> VS Code</span>
+            <span class="skill-pill"><i class="fas fa-triangle" style="font-size:.7rem"></i> Vercel</span>
+            <span class="skill-pill"><i class="fas fa-layer-group"></i> UI/UX Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="sec-eyebrow">Say Hello</div>
+      <h2 class="sec-title">Let's <em>Work Together</em></h2>
+      <p class="sec-sub">Open to internships, freelance projects, and full-time roles. Drop a message and I'll get back to you.</p>
+      <div class="contact-layout">
+        <div class="contact-info-col">
+          <div class="contact-card">
+            <a href="mailto:kkparmar564@gmail.com" class="contact-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div class="ci-text"><span class="ci-label">Email</span><span class="ci-val">kkparmar564@gmail.com</span></div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/krishna-parmar-900226304" target="_blank" class="contact-item">
+              <div class="ci-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="ci-text"><span class="ci-label">LinkedIn</span><span class="ci-val">krishna-parmar-900226304</span></div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+            <a href="https://github.com/parmarkrishna12" target="_blank" class="contact-item">
+              <div class="ci-icon"><i class="fab fa-github"></i></div>
+              <div class="ci-text"><span class="ci-label">GitHub</span><span class="ci-val">parmarkrishna12</span></div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="ci-text"><span class="ci-label">Location</span><span class="ci-val">Mumbai, India</span></div>
+            </div>
+          </div>
+          <div class="availability-box">
+            <span class="avail-dot"></span>
+            <div>
+              <strong>Available for work</strong>
+              <p>Currently looking for internships &amp; full-time roles</p>
+            </div>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form-col" onsubmit="return false">
+          <div class="form-row-2">
+            <div class="field-wrap">
+              <label>Full Name</label>
+              <input type="text" id="from_name" name="from_name" placeholder="John Doe" required/>
+            </div>
+            <div class="field-wrap">
+              <label>Email Address</label>
+              <input type="email" id="from_email" name="from_email" placeholder="john@example.com" required/>
+            </div>
+          </div>
+          <div class="field-wrap">
+            <label>Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Collaboration" required/>
+          </div>
+          <div class="field-wrap">
+            <label>Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="cta-primary" id="send-btn" style="width:100%;justify-content:center">
+            <span id="btn-text">Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <a href="#home" class="footer-logo"><span class="logo-box">K</span><span class="logo-name">rishna Parmar</span></a>
+      <div class="footer-socials">
+        <a href="https://github.com/parmarkrishna12" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/krishna-parmar-900226304" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:kkparmar564@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Designed &amp; built by <strong>Krishna Parmar</strong> · Mumbai, India</p>
+      <p>© 2025 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
